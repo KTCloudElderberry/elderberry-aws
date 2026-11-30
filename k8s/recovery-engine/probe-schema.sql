@@ -14,3 +14,6 @@ CREATE TABLE IF NOT EXISTS recovery_check.write_probe (
 REVOKE ALL ON SCHEMA recovery_check FROM PUBLIC;
 GRANT USAGE ON SCHEMA recovery_check TO recovery_writer;
 GRANT SELECT, INSERT ON recovery_check.write_probe TO recovery_writer;
+-- monitor는 쓰기 검증 결과 조회만 (복구 엔진 요청, 11/27)
+GRANT USAGE ON SCHEMA recovery_check TO recovery_monitor;
+GRANT SELECT ON recovery_check.write_probe TO recovery_monitor;
