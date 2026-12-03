@@ -139,4 +139,4 @@ terraform -chdir=daily destroy
 
 | 파트 | 담당 |
 |---|---|
-| **AWS (이 레포)** | 김태현 |
+| **AWS** | 김태현 |
