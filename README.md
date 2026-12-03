@@ -140,8 +140,3 @@ terraform -chdir=daily destroy
 | 파트 | 담당 |
 |---|---|
 | **AWS (이 레포)** | 김태현 |
-| 온프렘 · Tailscale · Cloudflare (PM) | 고준석 |
-| 복구 엔진 | 김영배 |
-| 진단 엔진 | 박재영 |
-| CI/CD · Argo CD | 이경현 |
-| 모니터링 | 김채원 |
