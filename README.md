@@ -34,7 +34,7 @@ KT Cloud 인프라 과정 5회차 · 2차 심화 프로젝트 · 팀 엘더베�
 ## 🏗️ 아키텍처
 
 <p align="center">
-  <img src="docs/images/architecture.jpg" alt="엘더베리 하이브리드 클라우드 아키텍처" width="900">
+  <img src="docs/images/architecture.jpg.jpg" alt="엘더베리 하이브리드 클라우드 아키텍처" width="900">
 </p>
 
 - **평소:** Cloudflare → ALB → 2a·2c 쿠폰 앱 → Primary DB
